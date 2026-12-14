@@ -1,0 +1,9 @@
+*.efi
+*.bin
+*.rom
+*.log
+*.pdb
+*.zip
+*.7z
+target/
+.env*
